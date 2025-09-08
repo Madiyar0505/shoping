@@ -6,7 +6,7 @@ import { Plus, Search, Filter, MoreVertical, Edit, Trash } from 'lucide-react';
 export default function ProductsPage() {
   const [products] = useState([
     {
-      id: 1,
+      _id: '1',
       title: 'iPhone 13 Pro',
       price: 899.99,
       category: 'Смартфондар',
@@ -14,7 +14,7 @@ export default function ProductsPage() {
       status: 'active'
     },
     {
-      id: 2,
+      _id: '2',
       title: 'MacBook Pro M1',
       price: 1299.99,
       category: 'Ноутбуктер',
@@ -98,7 +98,7 @@ export default function ProductsPage() {
                 </thead>
                 <tbody className="divide-y divide-gray-200 bg-white">
                   {products.map((product) => (
-                    <tr key={product.id}>
+                    <tr key={product._id}>
                       <td className="whitespace-nowrap py-4 pl-4 pr-3 text-sm font-medium text-gray-900 sm:pl-6">
                         {product.title}
                       </td>
