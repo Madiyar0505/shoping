@@ -7,52 +7,58 @@ import { Search, SlidersHorizontal } from 'lucide-react';
 // Временные данные для демонстрации
 const DEMO_PRODUCTS = [
   {
-    id: 1,
+    _id: '1',
     title: 'Смартфон iPhone 13',
     price: 399990,
     description: 'Новейший iPhone с потрясающей камерой и производительностью',
     category: 'Электроника',
-    image: '/images/products/smartphones/iphone-15-pro-max.jpg'
+    image: '/images/products/smartphones/iphone-15-pro-max.jpg',
+    brand: 'Apple'
   },
   {
-    id: 2,
+    _id: '2',
     title: 'Наушники AirPods Pro',
     price: 119990,
     description: 'Беспроводные наушники с шумоподавлением',
     category: 'Электроника',
-    image: '/images/products/laptops/laptops1.jpg'
+    image: '/images/products/laptops/laptops1.jpg',
+    brand: 'Apple'
   },
   {
-    id: 3,
+    _id: '3',
     title: 'Кроссовки Nike Air Max',
     price: 49990,
     description: 'Стильные и удобные кроссовки для повседневной носки',
     category: 'Одежда',
-    image: '/images/products/laptops/1742062970701-MacBook Pro 16 M3 Max.jpg'
+    image: '/images/products/laptops/1742062970701-MacBook Pro 16 M3 Max.jpg',
+    brand: 'Nike'
   },
   {
-    id: 4,
+    _id: '4',
     title: 'Умные часы Samsung Galaxy Watch',
     price: 89990,
     description: 'Смарт-часы с множеством функций для спорта и здоровья',
     category: 'Аксессуары',
-    image: '/images/products/laptops/1742062970701-MacBook Pro 16 M3 Max.jpg'
+    image: '/images/products/laptops/1742062970701-MacBook Pro 16 M3 Max.jpg',
+    brand: 'Samsung'
   },
   {
-    id: 5,
+    _id: '5',
     title: 'Ноутбук MacBook Pro',
     price: 899990,
     description: 'Мощный ноутбук для профессиональной работы',
     category: 'Электроника',
-    image: '/images/products/laptops/laptops1.jpg'
+    image: '/images/products/laptops/laptops1.jpg',
+    brand: 'Apple'
   },
   {
-    id: 6,
+    _id: '6',
     title: 'Фотокамера Sony A7 III',
     price: 799990,
     description: 'Профессиональная беззеркальная камера',
     category: 'Электроника',
-    image: '/images/products/smartphones/iphone-15-pro-max.jpg'
+    image: '/images/products/smartphones/iphone-15-pro-max.jpg',
+    brand: 'Sony'
   }
 ];
 
@@ -86,7 +92,7 @@ export default function ProductsPage() {
       case 'price_desc':
         return b.price - a.price;
       case 'new':
-        return b.id - a.id;
+        return Number(b._id) - Number(a._id);
       default:
         return 0;
     }
@@ -153,7 +159,7 @@ export default function ProductsPage() {
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
           {sortedProducts.map(product => (
             <ProductCard
-              key={product.id}
+              key={product._id}
               {...product}
             />
           ))}
