@@ -1,5 +1,7 @@
 import { NextResponse } from 'next/server';
 import { categories } from '@/app/data/categories';
+import { connectToDatabase } from '@/app/lib/db';
+import Category from '@/app/models/Category';
 
 export async function GET() {
   try {
@@ -15,7 +17,7 @@ export async function GET() {
 
 export async function POST(request: Request) {
   try {
-    await dbConnect();
+    await connectToDatabase();
     const body = await request.json();
     
     const category = await Category.create(body);
