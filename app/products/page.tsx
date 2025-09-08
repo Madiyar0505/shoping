@@ -12,6 +12,7 @@ const DEMO_PRODUCTS = [
     price: 399990,
     description: 'Новейший iPhone с потрясающей камерой и производительностью',
     category: 'Электроника',
+    subcategory: 'Смартфоны',
     image: '/images/products/smartphones/iphone-15-pro-max.jpg',
     brand: 'Apple'
   },
@@ -21,6 +22,7 @@ const DEMO_PRODUCTS = [
     price: 119990,
     description: 'Беспроводные наушники с шумоподавлением',
     category: 'Электроника',
+    subcategory: 'Аксессуары',
     image: '/images/products/laptops/laptops1.jpg',
     brand: 'Apple'
   },
@@ -30,6 +32,7 @@ const DEMO_PRODUCTS = [
     price: 49990,
     description: 'Стильные и удобные кроссовки для повседневной носки',
     category: 'Одежда',
+    subcategory: 'Обувь',
     image: '/images/products/laptops/1742062970701-MacBook Pro 16 M3 Max.jpg',
     brand: 'Nike'
   },
@@ -39,6 +42,7 @@ const DEMO_PRODUCTS = [
     price: 89990,
     description: 'Смарт-часы с множеством функций для спорта и здоровья',
     category: 'Аксессуары',
+    subcategory: 'Смарт-часы',
     image: '/images/products/laptops/1742062970701-MacBook Pro 16 M3 Max.jpg',
     brand: 'Samsung'
   },
@@ -48,6 +52,7 @@ const DEMO_PRODUCTS = [
     price: 899990,
     description: 'Мощный ноутбук для профессиональной работы',
     category: 'Электроника',
+    subcategory: 'Ноутбуки',
     image: '/images/products/laptops/laptops1.jpg',
     brand: 'Apple'
   },
@@ -57,6 +62,7 @@ const DEMO_PRODUCTS = [
     price: 799990,
     description: 'Профессиональная беззеркальная камера',
     category: 'Электроника',
+    subcategory: 'Фотокамеры',
     image: '/images/products/smartphones/iphone-15-pro-max.jpg',
     brand: 'Sony'
   }
