@@ -4,10 +4,11 @@ import ImageUpload from './ImageUpload';
 import { uploadImage } from '@/app/lib/uploadImage';
 
 interface Category {
-  id: string;
-  name: string;
+  _id: string;
+  title: string;
   description?: string;
   image?: string;
+  slug?: string;
 }
 
 interface ProductFormProps {
@@ -139,8 +140,8 @@ export default function ProductForm({ onClose, onSubmit, categories }: ProductFo
             >
               <option value="">Санатты таңдаңыз</option>
               {categories.map((category) => (
-                <option key={category.id} value={category.id}>
-                  {category.name}
+                <option key={category._id} value={category._id}>
+                  {category.title}
                 </option>
               ))}
             </select>
